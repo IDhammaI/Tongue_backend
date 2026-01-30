@@ -1,0 +1,9 @@
+Flask==3.0.3
+Flask_Cors==5.0.0
+matplotlib==3.1.2
+numpy==1.19.5
+opencv_python==4.11.0.86
+pandas==1.1.5
+Pillow==10.4.0
+tensorflow_gpu==2.4.0
+gunicorn==23.0.0

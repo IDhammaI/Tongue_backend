@@ -1,0 +1,6 @@
+efficientnetv2_best.h5
+logs/
+.idea
+__pycache__
+efficientnetv2_best_head_CBAM.h5
+efficientnetv2_only_best.h5
